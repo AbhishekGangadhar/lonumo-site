@@ -132,7 +132,7 @@ const base = {
   csp, inlineScript,
   posthogSnippet,
   cssHash: sha(css), jsHash: sha(js),
-  ogImageAlt: `${config.appName}: ${config.tagline} A cairn of three chalk stones on a slate board.`,
+  ogImageAlt: `${config.appName}: ${config.tagline} A cairn of three chalk stones on a chalkboard.`,
 };
 
 const fmtDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
