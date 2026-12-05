@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://habitone.example/sitemap.xml
+Sitemap: https://lonumo.app/sitemap.xml

@@ -26,16 +26,17 @@
 <meta name="twitter:description" content="{{page.ogDescription}}">
 <meta name="twitter:image" content="{{domain}}/og.jpg">
 <meta name="twitter:image:alt" content="{{ogImageAlt}}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/fonts/caveat-brush.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v={{cssHash}}">
+<link rel="icon" href="{{basePath}}/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{basePath}}/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{basePath}}/apple-touch-icon.png">
+<link rel="manifest" href="{{basePath}}/site.webmanifest">
+<link rel="preload" href="{{basePath}}/fonts/caveat-brush.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{basePath}}/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{basePath}}/styles.css?v={{cssHash}}">
 <script>{{inlineScript}}</script>
-<script src="/main.js?v={{jsHash}}" defer></script>
+<script src="{{basePath}}/main.js?v={{jsHash}}" defer></script>
 {{page.jsonld}}
+{{posthogSnippet}}
 </head>
 <body class="page page--{{page.id}}">
 {{> defs}}

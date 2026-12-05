@@ -1,6 +1,6 @@
-# HabitOne marketing site
+# Lonumo marketing site
 
-A static site for the iPhone app (working name "HabitOne"). Source in `site/`, built output in `dist-site/` (the folder to deploy). No framework, no dependencies, no third-party requests.
+A static site for the iPhone app Lonumo (pronounced LOH-noo-moh). Source in `site/`, built output in `dist-site/` (the folder to deploy). No framework, no dependencies, no third-party requests.
 
 ## Rename the app or change links
 
@@ -11,8 +11,10 @@ Everything that can change lives in **`site/config.json`**:
 | `appName` | The app's name, used in every page, title, meta tag, the OG image, JSON-LD and the manifest |
 | `tagline` | Used in the OG image and the manifest |
 | `appStoreUrl` | The App Store link behind every Download button (placeholder now) |
-| `domain` | Canonical URLs, Open Graph URLs, robots.txt and sitemap.xml (placeholder now) |
-| `supportEmail` | The mailto on /support and /privacy (placeholder now) |
+| `domain` | Canonical URLs, Open Graph URLs, robots.txt and sitemap.xml. Planned production domain: `https://lonumo.app` (not bought yet) |
+| `basePath` | Prefix for asset and page paths. Use `/lonumo-site` while the site is on GitHub Pages at `https://abhishekgangadhar.github.io/lonumo-site/`. Set it to `""` when `lonumo.app` is connected, then rebuild. |
+| `posthogKey`, `posthogHost` | PostHog project key and host. Leave both empty to emit no analytics snippet (the default). When both are set, the build injects the snippet and loosens the Content Security Policy for that host. |
+| `supportEmail` | The mailto on /support and /privacy (placeholder: support@lonumo.app) |
 | `copyrightHolder` | Footer copyright and the privacy page contact line |
 | `termsUrl` | Apple's standard licence (Terms of use) |
 | `minOS` | The iOS version in the copy |

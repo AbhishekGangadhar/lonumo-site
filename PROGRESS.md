@@ -17,3 +17,4 @@
 01:00 pm: pricing removed from landing, FAQ, support, nav; Free vs Pro kept; rebuilding
 01:03 pm: pricing removed; hard-rule scan clean; shots updated; zip rebuilt
 01:04 pm: box copies updated at /workspace/habit-app/landing/; done
+01:25 pm: renamed site to Lonumo; empty PostHog config; GitHub Pages basePath /lonumo-site; privacy wording updated

@@ -1,4 +1,4 @@
-Hard-rule scan, 2026-12-06 01:03 local time
+Hard-rule scan, 2026-12-06 01:25 local time
 Scanned 52 text files in dist-site/ and site/ (this scanner itself is skipped: it names the banned things).
 
 [clean] Exclamation marks in visible text, alt text, meta, comments and strings
@@ -9,7 +9,7 @@ Scanned 52 text files in dist-site/ and site/ (this scanner itself is skipped: i
 [clean] Streak and guilt words, fire emoji, bar charts
 
 Allowed URLs that occur (not hits):
-    https://habitone.example  (the site's own domain from config (canonical, og:url, sitemap))
+    https://lonumo.app  (the site's own domain from config (canonical, og:url, sitemap))
     https://apps.apple.com/app/id0000000000  (App Store placeholder from config)
     http://www.w3.org/  (XML namespace identifier, never fetched)
     https://www.apple.com/legal/  (Apple standard licence (Terms of use))

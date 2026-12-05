@@ -1,24 +1,24 @@
 {
-  "name": "HabitOne",
-  "short_name": "HabitOne",
+  "name": "Lonumo",
+  "short_name": "Lonumo",
   "description": "One habit at a time.",
-  "start_url": "/",
+  "start_url": "/lonumo-site/",
   "display": "browser",
   "background_color": "#1E2A2D",
   "theme_color": "#1E2A2D",
   "icons": [
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/lonumo-site/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/lonumo-site/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "/favicon.svg",
+      "src": "/lonumo-site/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

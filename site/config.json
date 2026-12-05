@@ -1,13 +1,16 @@
 {
-  "appName": "HabitOne",
+  "appName": "Lonumo",
   "tagline": "One habit at a time.",
   "appStoreUrl": "https://apps.apple.com/app/id0000000000",
-  "domain": "https://habitone.example",
-  "supportEmail": "support@habitone.example",
+  "domain": "https://lonumo.app",
+  "supportEmail": "support@lonumo.app",
   "copyrightHolder": "Abhishek Gangadhar",
   "termsUrl": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-  "trialDays": 7,
   "minOS": "iOS 17",
+  "basePath": "/lonumo-site",
+  "posthogKey": "",
+  "posthogHost": "",
+  "trialDays": 7,
   "prices": {
     "us": { "label": "Dollars", "currency": "USD", "yearly": "$29.99", "yearlyPerMonth": "$2.50", "monthly": "$4.99", "lifetime": "$59.99" },
     "in": { "label": "Rupees", "currency": "INR", "yearly": "₹1,499", "yearlyPerMonth": "₹125", "monthly": "₹299", "lifetime": "₹3,999" }

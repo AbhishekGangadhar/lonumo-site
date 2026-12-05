@@ -18,6 +18,9 @@ const OUT = path.join(ROOT, 'dist-site');
 const args = new Set(process.argv.slice(2));
 
 const config = JSON.parse(fs.readFileSync(path.join(SITE, 'config.json'), 'utf8'));
+const basePath = String(config.basePath || '').replace(/\/$/, '');
+const posthogKey = String(config.posthogKey || '').trim();
+const posthogHost = String(config.posthogHost || '').trim().replace(/\/$/, '');
 const read = (p) => fs.readFileSync(p, 'utf8');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const get = (obj, key) => key.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
@@ -78,8 +81,8 @@ const usedImages = new Set();
 const shot = (attrs) => {
   const a = Object.fromEntries([...attrs.matchAll(/(\w+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
   const sizes = SHOT_SIZES[SHOT_KIND[a.name] || 'main'];
-  const set = (ext) => [300, 600].map((w) => { usedImages.add(`${a.name}-${w}.${ext}`); return `/img/${a.name}-${w}.${ext} ${w}w`; }).join(', ');
-  return `<picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}"><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="/img/${a.name}-300.jpg" srcset="${set('jpg')}" sizes="${sizes}" width="900" height="1956" loading="lazy" decoding="async" alt="${a.alt}"></picture>`;
+  const set = (ext) => [300, 600].map((w) => { usedImages.add(`${a.name}-${w}.${ext}`); return `${basePath}/img/${a.name}-${w}.${ext} ${w}w`; }).join(', ');
+  return `<picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}"><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${basePath}/img/${a.name}-300.jpg" srcset="${set('jpg')}" sizes="${sizes}" width="900" height="1956" loading="lazy" decoding="async" alt="${a.alt}"></picture>`;
 };
 
 const render = (tpl, vars) => {
@@ -93,7 +96,7 @@ const render = (tpl, vars) => {
       .replace(/\{\{([\w.]+)\}\}/g, (m, k) => {
         const raw = get(vars, k);
         if (raw === undefined) fail(`missing value ${k}`);
-        return k.startsWith('raw.') || k === 'content' || k === 'page.jsonld' || k === 'inlineScript' ? raw : esc(raw);
+        return k.startsWith('raw.') || k === 'content' || k === 'page.jsonld' || k === 'inlineScript' || k === 'posthogSnippet' ? raw : esc(raw);
       });
   } while (out !== prev);
   return out;
@@ -106,16 +109,24 @@ const js = read(path.join(SRC, 'main.js'));
 // Sets "js" so drawings may animate. If main.js never runs (blocked, failed), the class is taken off and every drawing shows finished.
 const inlineScript = "if('IntersectionObserver' in window){var d=document.documentElement;d.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(window.__chalk===undefined)d.classList.remove('js')},50)})}";
 const inlineHash = crypto.createHash('sha256').update(inlineScript).digest('base64');
+const posthogOn = Boolean(posthogKey && posthogHost);
+const posthogSnippet = posthogOn ? `<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init(${JSON.stringify(posthogKey)},{api_host:${JSON.stringify(posthogHost)},person_profiles:"identified_only"});</script>` : '';
+const scriptSrc = ["'self'", `'sha256-${inlineHash}'`];
+if (posthogOn) scriptSrc.push("'unsafe-inline'", posthogHost, posthogHost.replace(".i.posthog.com", "-assets.i.posthog.com"));
+const connectSrc = posthogOn ? posthogHost : "'none'";
 const csp = [
-  "default-src 'self'", `script-src 'self' 'sha256-${inlineHash}'`, "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data:", "font-src 'self'", "connect-src 'none'", "object-src 'none'", "base-uri 'self'", "form-action 'none'",
+  "default-src 'self'", `script-src ${scriptSrc.join(' ')}`, "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data:", "font-src 'self'", `connect-src ${connectSrc}`, "object-src 'none'", "base-uri 'self'", "form-action 'none'",
 ].join('; ');
 
 const now = new Date();
 const base = {
   ...config,
+  basePath,
   year: String(now.getFullYear()),
   csp, inlineScript,
+  posthogSnippet,
   cssHash: sha(css), jsHash: sha(js),
   ogImageAlt: `${config.appName}: ${config.tagline} A cairn of three chalk stones on a slate board.`,
 };
@@ -154,9 +165,9 @@ for (const p of pages) {
     ...base,
     page: {
       ...meta,
-      home: isHome ? '#top' : '/',
+      home: isHome ? '#top' : `${basePath}/`,
       homeLabel: isHome ? 'top of page' : 'home',
-      anchorBase: isHome ? '' : '/',
+      anchorBase: isHome ? '' : `${basePath}/`,
       updated: meta.updated ? fmtDate(meta.updated) : '',
       jsonld: '',
     },
@@ -185,7 +196,7 @@ for (const p of pages) {
 }
 
 // ---------------------------------------------------------------- static files
-write('styles.css', css);
+write('styles.css', css.replaceAll('url("/fonts/', `url("${basePath}/fonts/`));
 write('main.js', js.replace("var root = document.documentElement;", "window.__chalk = true;\n  var root = document.documentElement;"));
 write('favicon.svg', read(path.join(SRC, 'favicon.svg')));
 const copyDir = (from, to) => {
@@ -207,10 +218,15 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   ['/', '/privacy/', '/support/'].map((u) => `  <url><loc>${esc(config.domain + u)}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')
 }\n</urlset>\n`);
 write('site.webmanifest', JSON.stringify({
-  name: config.appName, short_name: config.appName, description: config.tagline, start_url: '/', display: 'browser',
+  name: config.appName, short_name: config.appName, description: config.tagline, start_url: `${basePath}/`, display: 'browser',
   background_color: '#1E2A2D', theme_color: '#1E2A2D',
-  icons: [{ src: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }],
+  icons: [
+    { src: `${basePath}/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' },
+    { src: `${basePath}/icon-512.png`, sizes: '512x512', type: 'image/png' },
+    { src: `${basePath}/favicon.svg`, sizes: 'any', type: 'image/svg+xml' },
+  ],
 }, null, 2) + '\n');
+write('.nojekyll', '');
 
 // ---------------------------------------------------------------- images rendered with headless Chrome
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
