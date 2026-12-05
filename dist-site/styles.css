@@ -233,9 +233,9 @@ h3 { font-size: var(--fs-h3); font-weight: 800; line-height: 1.24; }
 .shot--small .shot__frame::after { inset: -7px; border-width: 2.2px; }
 
 /* ------------------------------------------------------------ free and Pro */
-.pricing { padding-block: 0 var(--air); }
-.pricing__head { display: grid; gap: var(--s5); max-width: 40rem; }
-.pricing__head p { color: var(--muted); }
+.included { padding-block: 0 var(--air); }
+.included__head { display: grid; gap: var(--s5); max-width: 40rem; }
+.included__head p { color: var(--muted); }
 .tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 96px); margin-top: var(--s16); }
 .tier h3 { padding-bottom: var(--s4); border-bottom: 1.5px solid var(--board-line); margin-bottom: var(--s4); }
 .ticks { display: grid; gap: var(--s3); }
@@ -245,40 +245,6 @@ h3 { font-size: var(--fs-h3); font-weight: 800; line-height: 1.24; }
 .tier--pro .ico { color: var(--sky); }
 .ticks--row { grid-template-columns: repeat(2, max-content); gap: var(--s3) var(--s12); }
 .ticks--row .ico { color: var(--mint); }
-
-/* the price list: a chalked menu, not three cards */
-.menu { position: relative; margin-top: clamp(64px, 8vw, 112px); padding: clamp(24px, 4vw, 56px); max-width: 980px; }
-.menu::before { content: ""; position: absolute; inset: 0; border: 2.4px solid rgba(242, 244, 243, 0.6); border-radius: var(--r-xl); filter: url(#outline); pointer-events: none; }
-.region { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s2) var(--s3); }
-.region legend { float: left; margin-right: var(--s3); font-weight: 700; color: var(--muted); padding: 0; }
-.region__opt { position: relative; display: inline-flex; }
-.region input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.region label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s4); font-weight: 800; font-size: 0.96875rem; color: var(--muted); border: 2.4px solid transparent; border-radius: 999px; }
-.region input:checked + label { color: var(--ink); border-color: var(--sky); }
-.region input:focus-visible + label { outline: 3px solid var(--sun); outline-offset: 4px; }
-.region input:hover + label { color: var(--ink); }
-
-.plans { display: grid; gap: var(--s8); margin-top: var(--s10); }
-.plan { display: grid; grid-template-columns: auto auto minmax(24px, 1fr) auto; align-items: baseline; column-gap: var(--s4); row-gap: 0; }
-.plan h3 { font-family: var(--hand); font-weight: 400; font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem); line-height: 1; grid-column: 1; }
-.plan__tab { grid-column: 2; align-self: center; background: var(--sky); color: var(--on-chalk); font-size: 0.8125rem; font-weight: 800; line-height: 1; padding: 6px 10px; border-radius: 7px; transform: rotate(-2deg); }
-.plan__dots { grid-column: 3; border-bottom: 3px dotted rgba(195, 205, 206, 0.55); transform: translateY(-0.3em); min-width: 24px; }
-.plan:not(.plan--best) .plan__dots { grid-column: 2 / 4; }
-.plan__price { grid-column: 4; color: var(--muted); font-weight: 700; white-space: nowrap; }
-.plan__price b { font-size: clamp(2.5rem, 2rem + 2vw, 3.75rem); line-height: 1; color: var(--ink); margin-right: var(--s1); font-weight: 400; }
-.plan__line { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; margin-top: var(--s1); }
-.plan__line strong { color: var(--sky); }
-/* Neither font has the rupee sign (U+20B9), so that one glyph falls back to the system face. Sized to sit with its digits. */
-.rs { font-family: var(--ui); font-weight: 800; }
-.plan__price b .rs { font-size: 0.6em; vertical-align: 0.14em; margin-right: 0.04em; }
-.in { display: none; }
-.pricing:has(#region-in:checked) .in { display: inline; }
-.pricing:has(#region-in:checked) .us { display: none; }
-@supports not selector(:has(*)) {
-  .in { display: inline; margin-left: var(--s3); }
-  .region { display: none; }
-}
-.pricing__fine { margin-top: var(--s10); color: var(--muted); font-size: var(--fs-small); max-width: 44rem; }
 
 /* ------------------------------------------------------------ privacy */
 .private { padding-block: 0 var(--air); }
@@ -446,12 +412,6 @@ h3 { font-size: var(--fs-h3); font-weight: 800; line-height: 1.24; }
   .after__item { grid-template-columns: 132px minmax(0, 1fr); gap: var(--s6); align-items: start; }
   .after__item .shot { margin-left: 7px; }
   .tiers { grid-template-columns: 1fr; gap: var(--s12); margin-top: var(--s12); }
-  .menu { padding: var(--s6) var(--s5) var(--s8); margin-inline: -4px; }
-  .plan { grid-template-columns: auto 1fr; row-gap: var(--s1); }
-  .plan__dots { display: none; }
-  .plan__tab { grid-column: 2; justify-self: start; }
-  .plan__price { grid-column: 1 / -1; grid-row: 2; }
-  .plan__line { grid-row: 3; }
   .ticks--row { grid-template-columns: repeat(2, minmax(0, max-content)); gap: var(--s3) var(--s8); }
   .plate:not(.plate--small) { width: 100%; }
   .cta { width: 100%; align-items: stretch; }

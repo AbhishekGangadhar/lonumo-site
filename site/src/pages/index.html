@@ -172,9 +172,9 @@
 
 </div>
 
-<section class="pricing" id="pricing">
+<section class="included" id="included">
   <div class="wrap">
-    <div class="pricing__head">
+    <div class="included__head">
       <h2 class="display display--2">Free to keep. Pro adds depth.</h2>
       <p>The app is free to download, and the daily habit is free for as long as you use it. Free never takes away progress.</p>
     </div>
@@ -206,35 +206,6 @@
       </div>
     </div>
 
-    <div class="menu">
-      <fieldset class="region">
-        <legend>Prices in</legend>
-        <span class="region__opt"><input type="radio" name="region" id="region-us" checked><label for="region-us">{{prices.us.label}}</label></span>
-        <span class="region__opt"><input type="radio" name="region" id="region-in"><label for="region-in">{{prices.in.label}}</label></span>
-      </fieldset>
-      <ul class="plans">
-        <li class="plan plan--best">
-          <h3 class="hand">Yearly</h3>
-          <p class="plan__tab">Best value</p>
-          <span class="plan__dots" aria-hidden="true"></span>
-          <p class="plan__price"><span class="us"><b class="hand">{{price:us.yearly}}</b> a year</span><span class="in"><b class="hand">{{price:in.yearly}}</b> a year</span></p>
-          <p class="plan__line"><strong>{{trialDays}} days free</strong>, then <span class="us">{{price:us.yearlyPerMonth}}</span><span class="in">{{price:in.yearlyPerMonth}}</span> a month, billed yearly.</p>
-        </li>
-        <li class="plan">
-          <h3 class="hand">Monthly</h3>
-          <span class="plan__dots" aria-hidden="true"></span>
-          <p class="plan__price"><span class="us"><b class="hand">{{price:us.monthly}}</b> a month</span><span class="in"><b class="hand">{{price:in.monthly}}</b> a month</span></p>
-          <p class="plan__line">Billed each month.</p>
-        </li>
-        <li class="plan">
-          <h3 class="hand">Lifetime</h3>
-          <span class="plan__dots" aria-hidden="true"></span>
-          <p class="plan__price"><span class="us"><b class="hand">{{price:us.lifetime}}</b> once</span><span class="in"><b class="hand">{{price:in.lifetime}}</b> once</span></p>
-          <p class="plan__line">Pay once. No subscription.</p>
-        </li>
-      </ul>
-    </div>
-    <p class="pricing__fine">Purchases are handled by Apple. The App Store shows the price for your country, and it may differ from the prices here. Cancel any time in Settings, under your Apple ID subscriptions.</p>
   </div>
 </section>
 
@@ -284,10 +255,6 @@
       <details>
         <summary><span>What is free, and what is Pro?</span>{{svg:plus}}</summary>
         <p>The daily habit is free: logging, the check-in, 14 and 21 day windows, your cairn, the Kept shelf, one widget and one reminder. Pro adds history, plans, longer windows, more widgets, smart reminders, more boards and export. Pro never locks anything you already made.</p>
-      </details>
-      <details>
-        <summary><span>How do the free trial and cancelling work?</span>{{svg:plus}}</summary>
-        <p>The yearly plan starts with {{trialDays}} days free. Nothing is charged during the trial. Apple handles the purchase, and you can cancel any time in Settings, under your Apple ID subscriptions. If notifications are on, the app reminds you two days before the trial ends. If you cancel, your habits and counted days stay.</p>
       </details>
       <details>
         <summary><span>Where is my data?</span>{{svg:plus}}</summary>

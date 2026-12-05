@@ -1,4 +1,4 @@
-Hard-rule scan, 2026-12-06 00:12 local time
+Hard-rule scan, 2026-12-06 01:03 local time
 Scanned 52 text files in dist-site/ and site/ (this scanner itself is skipped: it names the banned things).
 
 [clean] Exclamation marks in visible text, alt text, meta, comments and strings
@@ -19,11 +19,3 @@ Allowed URLs that occur (not hits):
     http://localhost:8077  (local preview server used by the screenshot tools in site/tools, not shipped)
 
 RESULT: clean
-
-Plain grep cross-check (same rules, grep -rniE over dist-site/ and site/ text files, scanner excluded):
-  /outfit|figtree|fredoka|nunito|Inter|system-ui|googleapis/ -> 0 matches
-  /(red|crimson|tomato|firebrick|maroon)|#f00|#ff0000|rgb\(255, ?0, ?0\)/ -> 0 matches
-  /(cream|beige|ivory|wheat|bisque)/ -> 0 matches
-  /streak|don.t break|bar.?chart|🔥/ -> 0 matches
-  '!' in HTML text and attributes (dist-site):
-    0 matches

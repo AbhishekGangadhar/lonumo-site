@@ -68,7 +68,6 @@ for (const [k, fn] of Object.entries(prep)) svgs[k] = fn(svgs[k]);
 const partials = {};
 for (const f of fs.readdirSync(path.join(SRC, 'partials'))) partials[f.replace(/\.html$/, '')] = read(path.join(SRC, 'partials', f));
 
-const priceHtml = (v) => esc(v).replace(/₹/g, '<span class="rs">₹</span>');
 const SHOT_SIZES = {
   main: '(max-width: 640px) 72vw, 300px',
   cairn: '(max-width: 640px) 72vw, 340px',
@@ -91,7 +90,6 @@ const render = (tpl, vars) => {
       .replace(/\{\{> ([\w-]+)\}\}/g, (_, n) => partials[n] ?? fail(`missing partial ${n}`))
       .replace(/\{\{svg:([\w-]+)\}\}/g, (_, n) => svgs[n] ?? fail(`missing svg ${n}`))
       .replace(/\{\{shot ([^}]*)\}\}/g, (_, a) => shot(a))
-      .replace(/\{\{price:([\w.]+)\}\}/g, (_, k) => priceHtml(get(config.prices, k) ?? fail(`missing price ${k}`)))
       .replace(/\{\{([\w.]+)\}\}/g, (m, k) => {
         const raw = get(vars, k);
         if (raw === undefined) fail(`missing value ${k}`);
@@ -172,7 +170,6 @@ for (const p of pages) {
       name: config.appName, description: meta.description, url: `${config.domain}/`,
       operatingSystem: `${config.minOS} or later`, applicationCategory: 'HealthApplication',
       downloadUrl: config.appStoreUrl, isAccessibleForFree: true,
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       author: { '@type': 'Person', name: config.copyrightHolder },
     }));
   }

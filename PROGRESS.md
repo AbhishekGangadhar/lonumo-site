@@ -14,3 +14,5 @@
 00:13 launcher: opus build exited 0
 00:15 pm: opus done, verified; copying handoff to box
 00:16 pm: handoff copied to box /workspace/habit-app/landing/; all done
+01:00 pm: pricing removed from landing, FAQ, support, nav; Free vs Pro kept; rebuilding
+01:03 pm: pricing removed; hard-rule scan clean; shots updated; zip rebuilt

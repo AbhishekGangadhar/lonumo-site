@@ -2,7 +2,7 @@
 
 A static site for the iPhone app (working name "HabitOne"). Source in `site/`, built output in `dist-site/` (the folder to deploy). No framework, no dependencies, no third-party requests.
 
-## Rename the app, change prices or links
+## Rename the app or change links
 
 Everything that can change lives in **`site/config.json`**:
 
@@ -15,8 +15,9 @@ Everything that can change lives in **`site/config.json`**:
 | `supportEmail` | The mailto on /support and /privacy (placeholder now) |
 | `copyrightHolder` | Footer copyright and the privacy page contact line |
 | `termsUrl` | Apple's standard licence (Terms of use) |
-| `trialDays`, `minOS` | The trial length and the iOS version in the copy |
-| `prices.us`, `prices.in` | All six prices plus the yearly per-month figure; write ₹ as the real character |
+| `minOS` | The iOS version in the copy |
+
+Prices and `trialDays` may still appear in `site/config.json`, unused. The site does not show prices, trial lengths or currency.
 
 Then rebuild:
 
@@ -51,7 +52,7 @@ site/static/            fonts (WOFF2 subsets), optimised screenshots, PNG icons
 site/tools/             image pipeline and checks (below)
 ```
 
-Template tokens: `{{appName}}` and any config key, `{{price:us.yearly}}`, `{{svg:name}}`, `{{shot name="..." alt="..."}}`, `{{> partial}}`.
+Template tokens: `{{appName}}` and any config key, `{{svg:name}}`, `{{shot name="..." alt="..."}}`, `{{> partial}}`.
 
 ## Tools and checks
 
