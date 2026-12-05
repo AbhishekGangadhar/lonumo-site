@@ -118,7 +118,7 @@ const posthogSnippet = posthogOn ? `<script>${posthogScript}</script>` : '';
 const posthogHash = posthogOn ? crypto.createHash('sha256').update(posthogScript).digest('base64') : '';
 const scriptSrc = ["'self'", `'sha256-${inlineHash}'`];
 if (posthogOn) scriptSrc.push(`'sha256-${posthogHash}'`, posthogAssetsHost);
-const connectSrc = posthogOn ? posthogHost : "'none'";
+const connectSrc = posthogOn ? `${posthogHost} ${posthogAssetsHost}` : "'none'";
 const csp = [
   "default-src 'self'", `script-src ${scriptSrc.join(' ')}`, "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:", "font-src 'self'", `connect-src ${connectSrc}`, "object-src 'none'", "base-uri 'self'", "form-action 'none'",
