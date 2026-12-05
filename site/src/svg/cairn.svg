@@ -1,0 +1,26 @@
+<svg class="art art--cairn" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An example cairn drawn in chalk: three stones stacked on a ground line, marked 64, 43 and 22 days counted, with one grey pebble at the foot. A dotted outline on top shows where the next stone goes. A dotted trail goes past it.">
+<path d="M39.4 419.5 C49.1 419.6 78.3 420.4 97.5 420.3 C116.7 420.1 135.4 418.6 154.6 418.5 C173.8 418.5 193.4 419.8 212.6 420 C231.9 420.2 250.7 420.1 270.2 419.7 C289.6 419.4 309.9 418.1 329.3 417.9 C348.7 417.7 367.6 418.2 386.8 418.5 C405.9 418.8 425.1 420 444.2 419.7 C463.3 419.5 481.8 417.3 501.2 417 C520.6 416.7 550.7 417.7 560.6 417.9" pathLength="1" class="s c-line2" stroke-width="2"/>
+<path d="M95.7 95.8 C95.8 109.5 96.1 151 96.2 177.9 C96.4 204.8 96.2 230.6 96.4 257.4 C96.7 284.3 97.3 311.9 97.7 339.1 C98 366.2 98.3 406.8 98.5 420.3" pathLength="1" class="s c-muted" stroke-width="1.8"/>
+<path d="M92 382 L104 381.7" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M88 344 L104 343.4" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M92 306 L104 306.7" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M88 268 L104 269" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M92 230 L104 229.1" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M88 192 L104 192.5" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M92 154 L104 154.7" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<path d="M88 116 L104 116.3" pathLength="1" class="s c-muted" stroke-width="1.6"/>
+<g class="stone" style="--k:0"><path d="M425.9 352.2 C426.9 363.7 426.5 379.7 420.1 388.8 C413.6 397.9 401.2 401.8 387.1 406.8 C373 411.8 357.8 417.1 335.4 418.9 C313 420.6 272.6 419 252.6 417.3 C232.7 415.5 227.6 412.5 215.9 408.3 C204.2 404 189.9 399.3 182.6 391.9 C175.3 384.5 171.5 374.9 171.9 363.8 C172.3 352.7 178.1 335.4 184.8 325.2 C191.4 315.1 199.5 308.1 211.8 303 C224.2 298 237.1 296.2 258.9 294.8 C280.8 293.4 322.2 293.2 342.9 294.7 C363.5 296.2 370.8 299.8 382.6 303.9 C394.5 308 406.7 311.5 413.9 319.5 C421.1 327.6 424.8 340.6 425.9 352.2Z" class="f-sun" filter="url(#chalkfill)"/><text x="300" y="373.8" text-anchor="middle" class="hand t-onchalk" font-size="54">64</text></g>
+<g class="stone" style="--k:1"><path d="M401.5 245.8 C401.4 254.7 395.2 267 390.5 274 C385.8 281 383.1 284.4 373.3 287.8 C363.5 291.3 349.5 293.3 331.6 294.4 C313.7 295.5 283.3 295.3 265.9 294.4 C248.5 293.5 238.4 293 227.3 289.1 C216.3 285.3 204.6 278.9 199.5 271.4 C194.4 263.8 195.5 252.2 196.5 243.7 C197.5 235.2 200.1 226.8 205.4 220.2 C210.8 213.7 219.5 208.6 228.6 204.4 C237.7 200.2 242.8 196.7 259.9 195 C277 193.4 312.2 193.2 331.1 194.7 C350 196.1 363.3 199.4 373.3 203.7 C383.3 208 386.4 213.5 391.1 220.5 C395.8 227.5 401.6 236.9 401.5 245.8Z" class="f-sky" filter="url(#chalkfill)"/><text x="298" y="261.8" text-anchor="middle" class="hand t-onchalk" font-size="48">43</text></g>
+<g class="stone" style="--k:2"><path d="M376.7 162.2 C376.3 169.5 373.3 175.4 370.3 180.2 C367.4 185.1 365.7 188.9 359 191.6 C352.2 194.2 342.9 195.1 330 196.2 C317.2 197.3 295.2 199.4 281.8 198.1 C268.5 196.8 257.7 191.4 250 188.4 C242.4 185.5 239.7 185.5 235.9 180.4 C232.1 175.2 227.5 164.7 227.1 157.6 C226.7 150.4 229.6 142.5 233.6 137.4 C237.5 132.4 243.6 130 250.6 127.1 C257.6 124.2 262.2 121.2 275.3 119.9 C288.5 118.6 315.7 118.2 329.5 119.4 C343.3 120.6 351.2 124.2 358.4 127.1 C365.6 129.9 369.7 130.6 372.7 136.5 C375.8 142.3 377.1 154.9 376.7 162.2Z" class="f-mint" filter="url(#chalkfill)"/><text x="304" y="171.9" text-anchor="middle" class="hand t-onchalk" font-size="42">22</text></g>
+<ellipse cx="446" cy="412" rx="12" ry="7" class="f-slip" filter="url(#chalk)"/>
+<path d="M361.1 88.3 C361.5 93.5 362.3 97.4 359.9 100.8 C357.6 104.1 353 106.5 347 108.6 C341.1 110.8 333.7 112.9 324.2 113.8 C314.7 114.7 299.8 114.6 290 114 C280.2 113.4 271.4 111.9 265.3 110.1 C259.1 108.2 256 106.6 253.2 103 C250.4 99.5 248.5 94 248.5 88.6 C248.4 83.2 249.7 74.6 252.6 70.4 C255.5 66.3 260.6 65.6 265.8 63.6 C271.1 61.5 274.5 58.8 284.2 58.1 C293.9 57.4 314.4 58.4 324.1 59.3 C333.9 60.1 337.1 61.3 342.6 63.1 C348.2 64.9 354.3 65.8 357.4 70 C360.5 74.2 360.7 83.2 361.1 88.3Z" class="s c-ink dotted" stroke-width="2.4"/>
+<text x="392" y="60" class="hand t-ink" font-size="28" transform="rotate(-3 392 60)">your next stone</text>
+<path d="M388 68 C 380 74 374 78 366 80" pathLength="1" class="s c-ink" stroke-width="2.2"/>
+<text x="40" y="76" class="hand t-ink" font-size="30" transform="rotate(-4 40 76)">it only grows</text>
+<text x="470" y="236" class="hand t-ink" font-size="30">a cairn</text>
+<path d="M494 248 C 492 276 462 286 428 280" pathLength="1" class="s c-ink" stroke-width="2.2"/><path d="M440 270 L427 280 L441 289" pathLength="1" class="s c-ink" stroke-width="2.2"/>
+<text x="300" y="454" text-anchor="middle" class="t-muted small" font-size="19">an example</text>
+<path d="M20 478 C 160 470 300 486 566 472" class="s c-muted trail" stroke-width="2.6"/>
+<path d="M556 462 L570 472 L557 483" pathLength="1" class="s c-muted" stroke-width="2.2"/>
+<text x="566" y="452" text-anchor="end" class="t-muted small" font-size="19">marks the way</text>
+</svg>

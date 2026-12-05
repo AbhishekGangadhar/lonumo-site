@@ -1,0 +1,79 @@
+<!--page
+{
+  "id": "support",
+  "path": "/support/",
+  "title": "Support · {{appName}}",
+  "description": "Help with {{appName}}: restoring a purchase, managing a subscription, reminders, and where your data lives. Write to a person.",
+  "ogTitle": "Support · {{appName}}",
+  "ogDescription": "Help with {{appName}}, and a way to write to the person who makes it."
+}
+-->
+<article class="doc">
+  <div class="wrap doc__in">
+    <div class="doc__body">
+      <h1 class="display display--2">Support</h1>
+      <p class="lede doc__lede">Write by email. The person who makes {{appName}} reads every message and replies as soon as they can.</p>
+      <div class="doc__contact">
+        <a class="plate" href="mailto:{{supportEmail}}"><span>Email {{supportEmail}}</span></a>
+        <p class="cta__note">It helps to say which iPhone and iOS version you use.</p>
+      </div>
+
+      <section class="doc__part" aria-labelledby="s-before">
+        <h2 id="s-before">Before you write</h2>
+        <div class="faq faq__list doc__faq">
+          <details>
+            <summary><span>Where is Settings?</span>{{svg:plus}}</summary>
+            <p>On the Today screen, tap the round <strong>•••</strong> button at the top right. <strong>Settings</strong> is always the last row of that menu. It holds reminders, your plan, Restore purchases, and How it works.</p>
+          </details>
+          <details>
+            <summary><span>How do I restore a purchase?</span>{{svg:plus}}</summary>
+            <p>Open Settings in the app and tap <strong>Restore purchases</strong>. The app asks Apple for what this Apple ID has bought. Use the same Apple ID you bought with. If nothing is found, everything you made is still there.</p>
+          </details>
+          <details>
+            <summary><span>How do I cancel the trial or a subscription?</span>{{svg:plus}}</summary>
+            <p>Subscriptions are handled by Apple. In the iPhone Settings app, tap your name, then <strong>Subscriptions</strong>, then {{appName}}. In the app, Settings, <strong>Manage subscription</strong> opens the same screen. Cancel at least a day before a trial ends and you are not charged. Your habits and counted days stay either way.</p>
+          </details>
+          <details>
+            <summary><span>How do I ask for a refund?</span>{{svg:plus}}</summary>
+            <p>Apple handles payments, so refunds are asked for from Apple, at <a class="wavy" href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. The developer cannot issue them.</p>
+          </details>
+          <details>
+            <summary><span>How do I change the reminder time?</span>{{svg:plus}}</summary>
+            <p>Settings, then <strong>Daily reminder</strong>, or <strong>Morning check-in</strong> when the habit in focus is a quit habit. Pick a time that suits you. If notifications are off for {{appName}} in iPhone Settings, the app says so and the switch waits until you turn them on there.</p>
+          </details>
+          <details>
+            <summary><span>I missed yesterday. Can I still mark it?</span>{{svg:plus}}</summary>
+            <p>Yes, yesterday only. Open the <strong>•••</strong> menu on Today and choose <strong>Log yesterday</strong>, or <strong>Yesterday's check-in</strong> for a quit habit. You can count it, note a slip, or leave it open. Leaving it open is fine. Nothing resets.</p>
+          </details>
+          <details>
+            <summary><span>What does Not anymore do?</span>{{svg:plus}}</summary>
+            <p>It sets a habit aside. Every day stays counted, its stone stays on your cairn, and it can come back any time. Nothing is deleted.</p>
+          </details>
+          <details>
+            <summary><span>How do I export my data?</span>{{svg:plus}}</summary>
+            <p>With {{appName}} Pro, Settings, <strong>Export</strong> makes a JSON file, a CSV file, or a printable cairn poster, and hands it to the iOS share sheet.</p>
+          </details>
+          <details>
+            <summary><span>What happens to my data if I delete the app?</span>{{svg:plus}}</summary>
+            <p>It is deleted with the app. Your habits live only on this iPhone. There is no account and no server copy, so there is nothing to restore them from. If you have Pro, export first.</p>
+          </details>
+          <details>
+            <summary><span>Can I see the story from the start again?</span>{{svg:plus}}</summary>
+            <p>Yes. Settings, <strong>How it works</strong>: the story again, in nine chalk drawings.</p>
+          </details>
+        </div>
+        <p class="quiet doc__more">More about how the app works is in the <a class="wavy" href="/#questions">questions on the home page</a>.</p>
+      </section>
+
+      <section class="doc__part" aria-labelledby="s-thanks">
+        <h2 id="s-thanks">Acknowledgements</h2>
+        <p>{{appName}} and this site use two typefaces, both under the SIL Open Font License 1.1: Atkinson Hyperlegible Next, by the Braille Institute of America, and Caveat Brush, by Impallari Type.</p>
+      </section>
+      <p class="doc__download"><a class="wavy" href="{{appStoreUrl}}">Download {{appName}} on the App Store</a></p>
+    </div>
+    <div class="doc__art doc__art--slip" aria-hidden="true">
+      {{svg:slip-static}}
+      <p class="hand note">nothing is erased</p>
+    </div>
+  </div>
+</article>

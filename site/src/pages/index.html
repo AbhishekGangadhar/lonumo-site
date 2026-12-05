@@ -1,0 +1,318 @@
+<!--page
+{
+  "id": "home",
+  "path": "/",
+  "title": "{{appName}}: one habit at a time, on a chalkboard",
+  "description": "A habit tracker for iPhone that keeps one habit in focus for 21 days. Build one or quit one. Each habit you finish adds a stone to your cairn. Everything stays on your iPhone.",
+  "ogTitle": "{{appName}}: one habit at a time",
+  "ogDescription": "Ten resolutions wear one stick of chalk to a stub. Give it all to one habit for 21 days. Build it or quit it.",
+  "jsonld": ["app", "faq"]
+}
+-->
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <h1 class="display">One habit<br>at a time.</h1>
+      <p class="lede">Every January, a list of ten. By February, the board is wiped. {{appName}} gives your whole effort to one habit for 21 days. Build it or quit it. Then you choose the next.</p>
+      <div class="cta">
+        <a class="plate" href="{{appStoreUrl}}"><span>Download on the App Store</span></a>
+        <p class="cta__note">Free to download. For iPhone.</p>
+      </div>
+    </div>
+    <div class="hero__art">
+      {{svg:hero}}
+    </div>
+  </div>
+</section>
+
+<div id="how">
+
+<section class="beat beat--stick">
+  <div class="wrap beat__in">
+    <div class="beat__copy">
+      {{svg:tick1}}
+      <h2 class="display display--2">Willpower is one stick of chalk.</h2>
+      <p>Spread over ten habits, it is worn to a stub and every mark is thin. Given to one, it leaves a mark that stays.</p>
+    </div>
+    <div class="beat__art" data-draw>
+      {{svg:stick}}
+    </div>
+  </div>
+</section>
+
+<section class="beat beat--window">
+  <div class="wrap">
+    <div class="beat__copy beat__copy--wide">
+      {{svg:tick2}}
+      <h2 class="display display--2">Today is Day 0. Then 21 days.</h2>
+      <p>Short enough to finish. Long enough to stick. Then the habit is kept, and you choose the next.</p>
+    </div>
+    <div class="window__art" data-draw>
+      {{svg:tally21}}
+      <p class="hand note window__note">or pick 14 days, if that suits the habit better</p>
+    </div>
+  </div>
+</section>
+
+<section class="beat beat--build">
+  <div class="wrap beat__in beat__in--shot">
+    <div class="beat__copy">
+      {{svg:tick3}}
+      <h2 class="display display--2">Building a habit.</h2>
+      <p>When you have done it, tap <strong>Done today</strong>. One chalk stroke, and that is the whole job.</p>
+      <p class="quiet">A mark on a board, the way people have always counted days.</p>
+    </div>
+    <figure class="shot shot--build">
+      <p class="when hand">{{svg:sun}} 7:30 am</p>
+      <div class="shot__frame">{{shot name="today-after-first-session-release" alt="The Today screen for a habit called Read 10 pages. One chalk stroke on the board, 1 day counted, and the button now reads Done for today. Below it, the first small stone of a cairn."}}</div>
+      <figcaption class="hand note shot__note shot__note--right">{{svg:arrow-l}} one stroke, and the day is marked</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="beat beat--quit">
+  <div class="wrap">
+    <div class="beat__copy beat__copy--wide">
+      {{svg:tick4}}
+      <h2 class="display display--2">Quitting has no moment to mark.</h2>
+      <p>A day without smoking is only known once it is over. So a quit habit is counted differently, and just as seriously.</p>
+    </div>
+    <div class="day">
+      {{svg:trail}}
+      <ol class="day__list">
+        <li class="moment">
+          <p class="when hand">{{svg:sun}} 6:00 pm</p>
+          <figure class="shot">
+            <div class="shot__frame">{{shot name="02-quit-midday" alt="The Today screen for a habit being quit, Smoking, on Day 6 of 21. Six days counted. There is no done button, only a quiet outlined button that reads I slipped today, and the line: Today is still open. Your check-in comes tomorrow morning."}}</div>
+          </figure>
+          <h3>Nothing to press.</h3>
+          <p>At six in the evening you have not smoked. But the day is not over, so there is no button that says you did it.</p>
+        </li>
+        <li class="moment">
+          <p class="when hand">{{svg:moon}} 11:30 pm</p>
+          <figure class="shot">
+            <div class="shot__frame">{{shot name="04-quit-slipped-today" alt="The same screen after tapping I slipped today. A grey loop is drawn beside the six chalk strokes. The screen reads: A slip. Nothing is erased. Your 6 days still count, and they still add up."}}</div>
+          </figure>
+          <h3>Some nights, it happens.</h3>
+          <p>One tap on <strong>I slipped today</strong>. No lecture. A grey mark goes beside your count, and your count is exactly where it was.</p>
+        </li>
+        <li class="moment">
+          <p class="when hand">{{svg:sun}} 8:00 am</p>
+          <figure class="shot">
+            <div class="shot__frame">{{shot name="03-quit-checkin" alt="The next morning. The Today screen asks in handwriting: Was yesterday smoke-free? Two buttons: Yes, and I slipped."}}</div>
+          </figure>
+          <h3>After a good day, one question.</h3>
+          <p><em class="hand ask">Was yesterday smoke-free?</em> Yes is the stroke. If you already marked a slip, the app does not ask.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="equal">
+  <div class="wrap">
+    <h2 class="display display--2 equal__title">Same marks, same count, same weight.</h2>
+    <div class="equal__grid" data-draw>
+      <figure class="twin">
+        {{svg:twin-build}}
+        <figcaption><strong>Read 10 pages</strong><span>Building. 7 days counted.</span></figcaption>
+      </figure>
+      <figure class="twin">
+        {{svg:twin-quit}}
+        <figcaption><strong>Smoke-free</strong><span>Quitting. 7 days counted.</span></figcaption>
+      </figure>
+      <figure class="twin twin--slip">
+        {{svg:slip}}
+        <figcaption><strong>A slip</strong><span>A grey loop and a pebble. It never erases anything and never changes a count.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="beat beat--cairn" id="cairn">
+  <div class="wrap">
+    <div class="cairn__top">
+      <div class="beat__copy">
+        {{svg:tick5}}
+        <h2 class="display display--2">You set it down. It is kept.</h2>
+        <p>When the 21 days are done, the habit becomes a stone. The next habit you finish goes on top. The stack is your cairn, and it only grows.</p>
+        <details class="explain">
+          <summary><span>What's a cairn?</span></summary>
+          <p>A cairn is a small stack of stones left to mark the way. Each habit you finish adds one.</p>
+        </details>
+      </div>
+      <figure class="shot shot--cairn">
+        <div class="shot__frame">{{shot name="lookback-cairn-explainer-closed" alt="The Look back screen. 352 days counted, 5 stones, 74 centimetres tall. A cairn of five chalk stones stacked beside a ruler: Doomscrolling in bed, a quit habit, 120 days. Morning walk, 93. Early bedtime, 69. Sugar after dinner, a quit habit, 49. Read 10 pages, 21. Small grey pebbles sit beside some stones."}}</div>
+        <figcaption class="hand note shot__note shot__note--left">quit habits and build habits, in one stack {{svg:arrow-r}}</figcaption>
+      </figure>
+    </div>
+
+    <ol class="after">
+      <li class="after__item">
+        <figure class="shot shot--small">
+          <div class="shot__frame">{{shot name="15-quit-foothold" alt="The Foothold screen on Day 21 of 21. A chalk stone marked 22 has landed on the ground line. The screen reads: Your 21-day window is complete. Its stone has landed on your cairn. Buttons: Choose your next habit, and Keep going with this one."}}</div>
+        </figure>
+        <div>
+          <h3>Day 21 is called Foothold.</h3>
+          <p>The stone lands. Then you choose your next habit, or keep going with this one. Either way, every counted day stays.</p>
+        </div>
+      </li>
+      <li class="after__item">
+        <figure class="shot shot--small">
+          <div class="shot__frame">{{shot name="09-kept-shelf-quit" alt="The Kept screen. 330 days counted on the shelf. Four kept habits, each with its stone and a one-tap button: Doomscrolling in bed, Clear yesterday. Morning walk, Still doing it. Early bedtime, Still doing it. Sugar after dinner, resting."}}</div>
+        </figure>
+        <div>
+          <h3>Finished habits rest on the Kept shelf.</h3>
+          <p>One tap keeps a kept habit counting, and its stone keeps growing. The board stays clear for the one habit in focus.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+</div>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="pricing__head">
+      <h2 class="display display--2">Free to keep. Pro adds depth.</h2>
+      <p>The app is free to download, and the daily habit is free for as long as you use it. Free never takes away progress.</p>
+    </div>
+
+    <div class="tiers">
+      <div class="tier">
+        <h3>Always free</h3>
+        <ul class="ticks">
+          <li>{{svg:check}}One habit in focus, then the next, and the next</li>
+          <li>{{svg:check}}Logging, slips and the morning <span class="nowrap">check-in</span></li>
+          <li>{{svg:check}}14 and 21 day windows, for every habit</li>
+          <li>{{svg:check}}Foothold, your cairn and the Kept shelf</li>
+          <li>{{svg:check}}One suggestion for your next habit, or write your own</li>
+          <li>{{svg:check}}The Today widget and one daily reminder</li>
+          <li>{{svg:check}}The slate board and eight chalk colours</li>
+        </ul>
+      </div>
+      <div class="tier tier--pro">
+        <h3>{{appName}} Pro adds</h3>
+        <ul class="ticks">
+          <li>{{svg:check}}Full cairn history, back to any date</li>
+          <li>{{svg:check}}Plans for your next three habits, and a library of 40</li>
+          <li>{{svg:check}}Longer windows: 30, 66, or any length from 7 to 90 days</li>
+          <li>{{svg:check}}Cairn widgets for the Home Screen and Lock Screen</li>
+          <li>{{svg:check}}Smart reminders, with quiet hours</li>
+          <li>{{svg:check}}Four more slate boards</li>
+          <li>{{svg:check}}Export as JSON, CSV or a printable cairn poster</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu">
+      <fieldset class="region">
+        <legend>Prices in</legend>
+        <span class="region__opt"><input type="radio" name="region" id="region-us" checked><label for="region-us">{{prices.us.label}}</label></span>
+        <span class="region__opt"><input type="radio" name="region" id="region-in"><label for="region-in">{{prices.in.label}}</label></span>
+      </fieldset>
+      <ul class="plans">
+        <li class="plan plan--best">
+          <h3 class="hand">Yearly</h3>
+          <p class="plan__tab">Best value</p>
+          <span class="plan__dots" aria-hidden="true"></span>
+          <p class="plan__price"><span class="us"><b class="hand">{{price:us.yearly}}</b> a year</span><span class="in"><b class="hand">{{price:in.yearly}}</b> a year</span></p>
+          <p class="plan__line"><strong>{{trialDays}} days free</strong>, then <span class="us">{{price:us.yearlyPerMonth}}</span><span class="in">{{price:in.yearlyPerMonth}}</span> a month, billed yearly.</p>
+        </li>
+        <li class="plan">
+          <h3 class="hand">Monthly</h3>
+          <span class="plan__dots" aria-hidden="true"></span>
+          <p class="plan__price"><span class="us"><b class="hand">{{price:us.monthly}}</b> a month</span><span class="in"><b class="hand">{{price:in.monthly}}</b> a month</span></p>
+          <p class="plan__line">Billed each month.</p>
+        </li>
+        <li class="plan">
+          <h3 class="hand">Lifetime</h3>
+          <span class="plan__dots" aria-hidden="true"></span>
+          <p class="plan__price"><span class="us"><b class="hand">{{price:us.lifetime}}</b> once</span><span class="in"><b class="hand">{{price:in.lifetime}}</b> once</span></p>
+          <p class="plan__line">Pay once. No subscription.</p>
+        </li>
+      </ul>
+    </div>
+    <p class="pricing__fine">Purchases are handled by Apple. The App Store shows the price for your country, and it may differ from the prices here. Cancel any time in Settings, under your Apple ID subscriptions.</p>
+  </div>
+</section>
+
+<section class="private" id="privacy">
+  <div class="wrap private__in">
+    <h2 class="display display--2">It stays on your iPhone.</h2>
+    <div class="private__body">
+      <p>Everything you log stays on your iPhone. Nothing is sent anywhere.</p>
+      <ul class="ticks ticks--row">
+        <li>{{svg:check}}No account</li>
+        <li>{{svg:check}}No ads</li>
+        <li>{{svg:check}}No analytics</li>
+        <li>{{svg:check}}No network needed</li>
+      </ul>
+      <p class="quiet">Reminders are local notifications. Purchases go through the App Store. <a class="wavy" href="/privacy/">Read the privacy page</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 class="display display--2">Questions</h2>
+      <p class="quiet">Something else on your mind? <a class="wavy" href="/support/">Ask on the support page</a></p>
+    </div>
+    <div class="faq__list">
+      <details>
+        <summary><span>Why only one habit at a time?</span>{{svg:plus}}</summary>
+        <p>Because effort is one supply. Spread over ten habits, each one gets a thin mark. Given to one, it holds. You still end up with many habits. You just start them one after another.</p>
+      </details>
+      <details>
+        <summary><span>Why 21 days?</span>{{svg:plus}}</summary>
+        <p>It is short enough to finish and long enough to stick. It is a starting window, not a promise that a habit is automatic by then. You can pick 14 days instead. Longer windows are part of Pro.</p>
+      </details>
+      <details>
+        <summary><span>What happens after the 21 days?</span>{{svg:plus}}</summary>
+        <p>The habit's stone lands on your cairn. You can choose your next habit or keep going with this one. A finished habit moves to the Kept shelf, where one tap a day keeps it counting.</p>
+      </details>
+      <details>
+        <summary><span>How does quitting a habit work?</span>{{svg:plus}}</summary>
+        <p>A quit day is only known once it is over. So during the day there is nothing to press, only a quiet <strong>I slipped today</strong> if you need it. The next morning the app asks one question about yesterday. Yes counts the day.</p>
+      </details>
+      <details>
+        <summary><span>What if I slip, or miss a day?</span>{{svg:plus}}</summary>
+        <p>A slip is a grey mark beside your count. It never erases anything and never changes a count. A day you do not log is simply not counted. Nothing resets.</p>
+      </details>
+      <details>
+        <summary><span>What is free, and what is Pro?</span>{{svg:plus}}</summary>
+        <p>The daily habit is free: logging, the check-in, 14 and 21 day windows, your cairn, the Kept shelf, one widget and one reminder. Pro adds history, plans, longer windows, more widgets, smart reminders, more boards and export. Pro never locks anything you already made.</p>
+      </details>
+      <details>
+        <summary><span>How do the free trial and cancelling work?</span>{{svg:plus}}</summary>
+        <p>The yearly plan starts with {{trialDays}} days free. Nothing is charged during the trial. Apple handles the purchase, and you can cancel any time in Settings, under your Apple ID subscriptions. If notifications are on, the app reminds you two days before the trial ends. If you cancel, your habits and counted days stay.</p>
+      </details>
+      <details>
+        <summary><span>Where is my data?</span>{{svg:plus}}</summary>
+        <p>In the app, on your iPhone. There is no account and no server, so there is nothing to sign in to. Pro can export everything as a file.</p>
+      </details>
+      <details>
+        <summary><span>Which devices does it run on?</span>{{svg:plus}}</summary>
+        <p>iPhone, with {{minOS}} or later.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap close__in">
+    <div class="close__art" data-draw>
+      {{svg:cairn}}
+    </div>
+    <div class="close__copy">
+      <h2 class="display display--2">Start with one.</h2>
+      <p>You can change anything later.</p>
+      <div class="cta">
+        <a class="plate" href="{{appStoreUrl}}"><span>Download on the App Store</span></a>
+        <p class="cta__note">Free to download. For iPhone.</p>
+      </div>
+    </div>
+  </div>
+</section>
