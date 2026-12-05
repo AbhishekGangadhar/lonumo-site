@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lonumo.app/sitemap.xml
+Sitemap: https://lonumo.com/sitemap.xml
