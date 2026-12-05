@@ -11,3 +11,4 @@
 00:12 opus: verified at 1440, 1024, 768, 390 (no overflow); reduced-motion and no-JS show everything; hero motion frames checked; scroll video shots/landing-scroll.mp4 (24 s)
 00:12 opus: hard-rule scan clean (build/HARD-RULE-GREP.txt); links and assets valid, first view about 199 KB (build/VALIDATION.txt); privacy facts, deviations, open questions, README written; habitone-site-static.zip made
 00:12 opus: build done
+00:13 launcher: opus build exited 0
