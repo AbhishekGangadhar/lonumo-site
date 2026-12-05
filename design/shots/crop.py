@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Crops the tall headless screenshots to the page (the footer band is the last flat board-deep row) and cuts review tiles."""
 import sys, os
 from PIL import Image

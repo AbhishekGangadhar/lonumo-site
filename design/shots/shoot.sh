@@ -1,4 +1,3 @@
-#!/bin/bash
 # Screenshots of the mock for self-review. Usage: shots/shoot.sh <tag>
 # Full-page shots force reduced motion, so every drawing is in its finished state.
 # Headless Chrome will not lay out narrower than 500 px, so the 390 shot renders the page in a 390 px iframe.

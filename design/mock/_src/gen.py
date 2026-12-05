@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Generates the hand-drawn chalk SVGs for the mock and assembles index.html from index.src.html.
 Run: python3 design/mock/_src/gen.py   (deterministic: every shape is seeded)"""
 import math, random, pathlib, re
@@ -261,7 +260,7 @@ def sub(m):
     k = m.group(1)
     if k not in A: missing.append(k); return ""
     return A[k]
-html = re.sub(r"<!--svg:([a-z0-9-]+)-->", sub, src)
+html = re.sub(r"\{\{svg:([a-z0-9-]+)\}\}", sub, src)
 (OUT / "index.html").write_text(html)
 (HERE / "svg").mkdir(exist_ok=True)
 for k, v in A.items(): (HERE / "svg" / (k + ".svg")).write_text(v + "\n")

@@ -140,7 +140,7 @@ h3 { font-size: var(--fs-h3); font-weight: 800; line-height: 1.24; }
   transition: transform var(--t-press) ease-out;
 }
 .plate::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--sky); border-radius: var(--r-l); filter: url(#rough); }
-.plate:hover::before { background: #A2D3F4; }
+.plate:hover::before { filter: url(#rough) brightness(1.07); }
 .plate:active { transform: scale(0.97); }
 .plate--small { min-height: 44px; padding: 0 var(--s5); font-size: 0.9375rem; border-radius: var(--r-m); }
 .plate--small::before { border-radius: var(--r-m); }
@@ -269,6 +269,9 @@ h3 { font-size: var(--fs-h3); font-weight: 800; line-height: 1.24; }
 .plan__price b { font-size: clamp(2.5rem, 2rem + 2vw, 3.75rem); line-height: 1; color: var(--ink); margin-right: var(--s1); font-weight: 400; }
 .plan__line { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; margin-top: var(--s1); }
 .plan__line strong { color: var(--sky); }
+/* Neither font has the rupee sign (U+20B9), so that one glyph falls back to the system face. Sized to sit with its digits. */
+.rs { font-family: var(--ui); font-weight: 800; }
+.plan__price b .rs { font-size: 0.6em; vertical-align: 0.14em; margin-right: 0.04em; }
 .in { display: none; }
 .pricing:has(#region-in:checked) .in { display: inline; }
 .pricing:has(#region-in:checked) .us { display: none; }

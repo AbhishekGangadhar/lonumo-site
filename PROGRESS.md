@@ -2,3 +2,5 @@
 23:22 launcher: fable design started
 23:27 fable: read briefs and app sources, design plan set, mock generator started
 23:37 fable: mock built and reviewed at 1440, 1024, 768, 390 (three rounds)
+23:42 fable: DESIGN.md, OPEN-QUESTIONS.md, mobile notes written; banned-things grep clean; final shots at 1440, 1024, 768, 390
+23:42 fable: design done
