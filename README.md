@@ -11,10 +11,10 @@ Everything that can change lives in **`site/config.json`**:
 | `appName` | The app's name, used in every page, title, meta tag, the OG image, JSON-LD and the manifest |
 | `tagline` | Used in the OG image and the manifest |
 | `appStoreUrl` | The App Store link behind every Download button (placeholder now) |
-| `domain` | Canonical URLs, Open Graph URLs, robots.txt and sitemap.xml. Planned production domain: `https://lonumo.app` (not bought yet) |
-| `basePath` | Prefix for asset and page paths. Use `/lonumo-site` while the site is on GitHub Pages at `https://abhishekgangadhar.github.io/lonumo-site/`. Set it to `""` when `lonumo.app` is connected, then rebuild. |
+| `domain` | Canonical URLs, Open Graph URLs, robots.txt and sitemap.xml. Production domain: `https://lonumo.com` |
+| `basePath` | Prefix for asset and page paths. Empty for the production domain (`https://lonumo.com`). Use `/lonumo-site` only if serving from the github.io project URL. |
 | `posthogKey`, `posthogHost` | PostHog project key and EU host. When both are set, the build injects a privacy-first snippet (memory persistence, no session recording, page views and outbound clicks only). Clear both to emit nothing. |
-| `supportEmail` | The mailto on /support and /privacy (placeholder: support@lonumo.app) |
+| `supportEmail` | The mailto on /support and /privacy (`support@lonumo.com`) |
 | `copyrightHolder` | Footer copyright and the privacy page contact line |
 | `termsUrl` | Apple's standard licence (Terms of use) |
 | `minOS` | The iOS version in the copy |
