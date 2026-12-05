@@ -1,0 +1,21 @@
+<svg class="art art--stick" viewBox="0 0 810 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One stick of chalk makes ten thin marks, a tenth each, and is worn down to a stub. Then the same stick, whole again, makes one heavy stroke.">
+<g filter="url(#chalk)" opacity=".86"><path d="M27.5 56.5 C27.4 62.5 27.3 80 26.9 92.3 C26.6 104.7 25.7 117.9 25.2 130.5 C24.7 143 24.2 161.4 24 167.6" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:14%;--e:21%"/>
+<path d="M64.6 55.9 C64.4 62.1 63.8 80.9 63.3 93.2 C62.9 105.5 62 117.2 61.9 129.7 C61.7 142.1 62.2 161.5 62.3 167.9" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:15.7%;--e:22.7%"/>
+<path d="M103 56.3 C102.8 62.3 101.9 79.8 101.7 92.3 C101.4 104.7 101.9 118.2 101.7 130.9 C101.4 143.5 100.4 161.9 100.2 168.1" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:17.5%;--e:24.5%"/>
+<path d="M141.6 55.8 C141.4 62 141 80.5 140.6 93 C140.2 105.6 139.6 118.6 139.2 131.1 C138.7 143.5 138 161.4 137.8 167.5" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:19.2%;--e:26.2%"/>
+<path d="M179 56.3 C178.8 62.4 178.5 80.9 178.2 93.2 C177.9 105.5 177.8 117.5 177.3 129.9 C176.9 142.3 175.9 161.5 175.6 167.8" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:20.9%;--e:27.9%"/>
+<path d="M217.4 55.6 C217 61.8 215.7 80 215.1 92.4 C214.5 104.8 214.1 117.5 213.9 130.1 C213.7 142.8 214.1 162 214.1 168.4" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:22.7%;--e:29.7%"/>
+<path d="M254.8 55.8 C254.6 62 253.7 80.4 253.5 92.9 C253.3 105.4 254 118.3 253.7 130.8 C253.4 143.2 252 161.4 251.7 167.5" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:24.4%;--e:31.4%"/>
+<path d="M293.3 56.2 C293.2 62.3 293.2 80.1 292.8 92.7 C292.4 105.3 291.6 119 291.1 131.7 C290.7 144.3 290.3 162.4 290.1 168.5" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:26.1%;--e:33.1%"/>
+<path d="M330.6 56.6 C330.3 62.7 329.4 80.7 328.9 93.1 C328.5 105.6 328 118.8 327.9 131.4 C327.7 144 328.2 162.4 328.2 168.6" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:27.9%;--e:34.9%"/>
+<path d="M369.4 56.5 C369.2 62.9 368.4 82.2 368.1 94.5 C367.8 106.8 367.9 118.1 367.6 130.3 C367.3 142.5 366.7 161.6 366.6 167.9" pathLength="1" class="s draw c-ink" stroke-width="3.2" style="--s:29.6%;--e:36.6%"/></g>
+<path d="M14 190 C 14 206 22 204 52 204 L 340 204 C 370 204 378 206 378 190" pathLength="1" class="s draw c-muted" stroke-width="2" style="--s:31.3%;--e:38.3%"/>
+<text x="196" y="252" text-anchor="middle" class="hand t-muted" font-size="38">a tenth each</text>
+<g transform="rotate(24 430 150)"><rect x="416" y="140" width="28" height="19" rx="4" class="f-ink" filter="url(#chalk)"/></g>
+<text x="432" y="118" text-anchor="middle" class="hand t-muted" font-size="34" transform="rotate(-3 432 118)">a stub</text>
+<g filter="url(#chalk)"><path d="M603.4 21.2 C602.8 31.9 600.8 63.7 599.9 85.8 C598.9 107.9 599.2 132.2 597.7 153.8 C596.2 175.4 592.5 194.2 590.9 215.4 C589.3 236.7 588.5 270.4 588.1 281.3" pathLength="1" class="s draw c-sky" stroke-width="26" style="--s:33.1%;--e:40.1%"/></g>
+<g transform="rotate(-58 664 256)"><rect x="612" y="243" width="104" height="26" rx="6" class="f-sky" filter="url(#chalk)"/></g>
+<text x="664" y="112" class="hand t-ink" font-size="40" transform="rotate(-3 664 112)">all of it,</text>
+<text x="664" y="154" class="hand t-ink" font-size="40" transform="rotate(-3 664 154)">to one</text>
+<path d="M520.1 304.4 C528.9 304.1 555.3 303.4 573.4 303 C591.6 302.7 610.9 302.3 629 302.3 C647 302.2 663.7 302.6 681.6 302.5 C699.6 302.5 718.7 302.2 736.8 301.7 C754.9 301.3 781.3 300.2 790.2 299.9" pathLength="1" class="s c-line" stroke-width="1.6"/>
+</svg>
