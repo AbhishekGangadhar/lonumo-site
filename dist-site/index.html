@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://lonumo.app/">
 <meta name="theme-color" content="#1E2A2D">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc=' 'sha256-M20g5iw4ZcyaIL1icL0dNkugWn//HB3gGN485Eltz3I=' https://eu-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://eu.i.posthog.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lonumo">
@@ -37,7 +37,9 @@
 <script src="/lonumo-site/main.js?v=ebe9f6f341" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Lonumo","description":"A habit tracker for iPhone that keeps one habit in focus for 21 days. Build one or quit one. Each habit you finish adds a stone to your cairn. Everything stays on your iPhone.","url":"https://lonumo.app/","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","downloadUrl":"https://apps.apple.com/app/id0000000000","isAccessibleForFree":true,"author":{"@type":"Person","name":"Abhishek Gangadhar"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why only one habit at a time?","acceptedAnswer":{"@type":"Answer","text":"Because effort is one supply. Spread over ten habits, each one gets a thin mark. Given to one, it holds. You still end up with many habits. You just start them one after another."}},{"@type":"Question","name":"Why 21 days?","acceptedAnswer":{"@type":"Answer","text":"It is short enough to finish and long enough to stick. It is a starting window, not a promise that a habit is automatic by then. You can pick 14 days instead. Longer windows are part of Pro."}},{"@type":"Question","name":"What happens after the 21 days?","acceptedAnswer":{"@type":"Answer","text":"The habit's stone lands on your cairn. You can choose your next habit or keep going with this one. A finished habit moves to the Kept shelf, where one tap a day keeps it counting."}},{"@type":"Question","name":"How does quitting a habit work?","acceptedAnswer":{"@type":"Answer","text":"A quit day is only known once it is over. So during the day there is nothing to press, only a quiet I slipped today if you need it. The next morning the app asks one question about yesterday. Yes counts the day."}},{"@type":"Question","name":"What if I slip, or miss a day?","acceptedAnswer":{"@type":"Answer","text":"A slip is a grey mark beside your count. It never erases anything and never changes a count. A day you do not log is simply not counted. Nothing resets."}},{"@type":"Question","name":"What is free, and what is Pro?","acceptedAnswer":{"@type":"Answer","text":"The daily habit is free: logging, the check-in, 14 and 21 day windows, your cairn, the Kept shelf, one widget and one reminder. Pro adds history, plans, longer windows, more widgets, smart reminders, more boards and export. Pro never locks anything you already made."}},{"@type":"Question","name":"Where is my data?","acceptedAnswer":{"@type":"Answer","text":"In the app, on your iPhone. There is no account and no server, so there is nothing to sign in to. Pro can export everything as a file."}},{"@type":"Question","name":"Which devices does it run on?","acceptedAnswer":{"@type":"Answer","text":"iPhone, with iOS 17 or later."}}]}</script>
-
+<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_rrsrboGBMUa2j3ngRdeaC4s6ocLDSx6L674kJeBZGtWb",{api_host:"https://eu.i.posthog.com",person_profiles:"identified_only",persistence:"memory",disable_session_recording:true,autocapture:false,capture_pageview:true});
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a||!window.posthog||!posthog.capture)return;var href=a.href;if(!href)return;if(a.getAttribute("data-ph")==="app_store_clicked"||href.indexOf("apps.apple.com")!==-1){posthog.capture("app_store_clicked",{url:href});return}if(/^https?:/i.test(href)&&href.indexOf(location.origin)!==0){posthog.capture("outbound_click",{url:href})}},true);</script>
 </head>
 <body class="page page--home">
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -82,7 +84,7 @@
       <a href="#included">What is free</a>
       <a href="#questions">Questions</a>
     </nav>
-    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
+    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
   </div>
 </header>
 
@@ -93,7 +95,7 @@
       <h1 class="display">One habit<br>at a time.</h1>
       <p class="lede">Every January, a list of ten. By February, the board is wiped. Lonumo gives your whole effort to one habit for 21 days. Build it or quit it. Then you choose the next.</p>
       <div class="cta">
-        <a class="plate" href="https://apps.apple.com/app/id0000000000"><span>Download on the App Store</span></a>
+        <a class="plate" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked"><span>Download on the App Store</span></a>
         <p class="cta__note">Free to download. For iPhone.</p>
       </div>
     </div>
@@ -454,7 +456,7 @@
   <div class="wrap private__in">
     <h2 class="display display--2">It stays on your iPhone.</h2>
     <div class="private__body">
-      <p>Everything you log stays on your iPhone. Nothing is sent anywhere.</p>
+      <p>Everything you log stays on your iPhone.</p>
       <ul class="ticks ticks--row">
         <li><svg class="ico" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <path d="M4 13 L10 19 L20 6" class="s" stroke-width="2.8"/>
@@ -462,9 +464,6 @@
         <li><svg class="ico" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <path d="M4 13 L10 19 L20 6" class="s" stroke-width="2.8"/>
 </svg>No ads</li>
-        <li><svg class="ico" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<path d="M4 13 L10 19 L20 6" class="s" stroke-width="2.8"/>
-</svg>No analytics</li>
         <li><svg class="ico" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <path d="M4 13 L10 19 L20 6" class="s" stroke-width="2.8"/>
 </svg>No network needed</li>
@@ -567,7 +566,7 @@
       <h2 class="display display--2">Start with one.</h2>
       <p>You can change anything later.</p>
       <div class="cta">
-        <a class="plate" href="https://apps.apple.com/app/id0000000000"><span>Download on the App Store</span></a>
+        <a class="plate" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked"><span>Download on the App Store</span></a>
         <p class="cta__note">Free to download. For iPhone.</p>
       </div>
     </div>

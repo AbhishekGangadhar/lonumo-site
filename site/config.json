@@ -8,8 +8,8 @@
   "termsUrl": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "minOS": "iOS 17",
   "basePath": "/lonumo-site",
-  "posthogKey": "",
-  "posthogHost": "",
+  "posthogKey": "phc_rrsrboGBMUa2j3ngRdeaC4s6ocLDSx6L674kJeBZGtWb",
+  "posthogHost": "https://eu.i.posthog.com",
   "trialDays": 7,
   "prices": {
     "us": { "label": "Dollars", "currency": "USD", "yearly": "$29.99", "yearlyPerMonth": "$2.50", "monthly": "$4.99", "lifetime": "$59.99" },

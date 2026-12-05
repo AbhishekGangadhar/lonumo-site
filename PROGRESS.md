@@ -19,3 +19,4 @@
 01:04 pm: box copies updated at /workspace/habit-app/landing/; done
 01:25 pm: renamed site to Lonumo; empty PostHog config; GitHub Pages basePath /lonumo-site; privacy wording updated
 01:29 pm: live at https://abhishekgangadhar.github.io/lonumo-site/ (GitHub Pages, repo AbhishekGangadhar/lonumo-site); shots from live URL
+01:33 pm: PostHog privacy-first snippet on; privacy page updated; rebuilding for Pages
