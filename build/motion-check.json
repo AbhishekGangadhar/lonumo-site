@@ -1,0 +1,34 @@
+{
+ "motionBeforeScroll": {
+  "bad": [
+   "undrawn:tick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick",
+   "undrawn:art art--stick"
+  ],
+  "count": 92,
+  "jsClass": "js"
+ },
+ "reducedMotion": {
+  "bad": [
+   "opacity0:INPUT.",
+   "opacity0:INPUT."
+  ],
+  "count": 2,
+  "jsClass": "js"
+ },
+ "noJs": {
+  "bad": [
+   "opacity0:INPUT.",
+   "opacity0:INPUT."
+  ],
+  "count": 2,
+  "jsClass": ""
+ }
+}

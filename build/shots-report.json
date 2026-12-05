@@ -1,0 +1,131 @@
+[
+ {
+  "file": "shots/landing-1440.png",
+  "docHeight": 10623,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "wide": []
+ },
+ {
+  "file": "shots/privacy-1440.png",
+  "docHeight": 3232,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "wide": []
+ },
+ {
+  "file": "shots/support-1440.png",
+  "docHeight": 1945,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "wide": []
+ },
+ {
+  "file": "shots/landing-1024.png",
+  "docHeight": 10020,
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/privacy-1024.png",
+  "docHeight": 3144,
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/support-1024.png",
+  "docHeight": 1858,
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/landing-768.png",
+  "docHeight": 11179,
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/privacy-768.png",
+  "docHeight": 3100,
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/support-768.png",
+  "docHeight": 1825,
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/landing-390.png",
+  "docHeight": 12618,
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/privacy-390.png",
+  "docHeight": 3625,
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ },
+ {
+  "file": "shots/support-390.png",
+  "docHeight": 2064,
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "wide": [
+   "rect.f-ledge",
+   "rect.f-deep",
+   "g.",
+   "rect.f-ink"
+  ]
+ }
+]

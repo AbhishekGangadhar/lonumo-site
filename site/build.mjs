@@ -106,7 +106,7 @@ function fail(msg) { throw new Error(msg); }
 const css = read(path.join(SRC, 'styles.css'));
 const js = read(path.join(SRC, 'main.js'));
 // Sets "js" so drawings may animate. If main.js never runs (blocked, failed), the class is taken off and every drawing shows finished.
-const inlineScript = "if('IntersectionObserver' in window){var d=document.documentElement;d.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(!window.__chalk)d.classList.remove('js')},50)})}";
+const inlineScript = "if('IntersectionObserver' in window){var d=document.documentElement;d.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(window.__chalk===undefined)d.classList.remove('js')},50)})}";
 const inlineHash = crypto.createHash('sha256').update(inlineScript).digest('base64');
 const csp = [
   "default-src 'self'", `script-src 'self' 'sha256-${inlineHash}'`, "style-src 'self' 'unsafe-inline'",

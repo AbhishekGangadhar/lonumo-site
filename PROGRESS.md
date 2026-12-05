@@ -7,3 +7,7 @@
 23:42 launcher: fable design exited 0
 23:47 launcher: opus build started
 23:59 opus: site source, config, build.mjs, images, fonts, OG and icons built; landing, privacy, support, 404 render at 1440 and 390
+00:06 pm: resumed monitoring; fable done, opus pid 83376 still running, no duplicates started
+00:12 opus: verified at 1440, 1024, 768, 390 (no overflow); reduced-motion and no-JS show everything; hero motion frames checked; scroll video shots/landing-scroll.mp4 (24 s)
+00:12 opus: hard-rule scan clean (build/HARD-RULE-GREP.txt); links and assets valid, first view about 199 KB (build/VALIDATION.txt); privacy facts, deviations, open questions, README written; habitone-site-static.zip made
+00:12 opus: build done

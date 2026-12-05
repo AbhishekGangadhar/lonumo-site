@@ -1,0 +1,29 @@
+Hard-rule scan, 2026-12-06 00:12 local time
+Scanned 52 text files in dist-site/ and site/ (this scanner itself is skipped: it names the banned things).
+
+[clean] Exclamation marks in visible text, alt text, meta, comments and strings
+[clean] Banned fonts (Outfit, Figtree, Fredoka, Nunito, Inter), system-ui, Google Fonts
+[clean] External http(s) URLs other than the allowed list
+[clean] Red-ish colours (red, crimson, tomato and kin; any colour with hue 350 to 10 and real saturation)
+[clean] Cream or beige colours (cream, beige, ivory and kin; light warm colours)
+[clean] Streak and guilt words, fire emoji, bar charts
+
+Allowed URLs that occur (not hits):
+    https://habitone.example  (the site's own domain from config (canonical, og:url, sitemap))
+    https://apps.apple.com/app/id0000000000  (App Store placeholder from config)
+    http://www.w3.org/  (XML namespace identifier, never fetched)
+    https://www.apple.com/legal/  (Apple standard licence (Terms of use))
+    https://schema.org  (JSON-LD vocabulary identifier, never fetched)
+    http://www.sitemaps.org/schemas/  (sitemap namespace identifier, never fetched)
+    https://reportaproblem.apple.com/  (Apple refunds (support page))
+    http://localhost:8077  (local preview server used by the screenshot tools in site/tools, not shipped)
+
+RESULT: clean
+
+Plain grep cross-check (same rules, grep -rniE over dist-site/ and site/ text files, scanner excluded):
+  /outfit|figtree|fredoka|nunito|Inter|system-ui|googleapis/ -> 0 matches
+  /(red|crimson|tomato|firebrick|maroon)|#f00|#ff0000|rgb\(255, ?0, ?0\)/ -> 0 matches
+  /(cream|beige|ivory|wheat|bisque)/ -> 0 matches
+  /streak|don.t break|bar.?chart|🔥/ -> 0 matches
+  '!' in HTML text and attributes (dist-site):
+    0 matches
