@@ -16,3 +16,4 @@
 00:16 pm: handoff copied to box /workspace/habit-app/landing/; all done
 01:00 pm: pricing removed from landing, FAQ, support, nav; Free vs Pro kept; rebuilding
 01:03 pm: pricing removed; hard-rule scan clean; shots updated; zip rebuilt
+01:04 pm: box copies updated at /workspace/habit-app/landing/; done
