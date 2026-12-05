@@ -59,6 +59,11 @@ const allowed = [
   ['https://schema.org', 'JSON-LD vocabulary identifier, never fetched'],
   ['http://localhost:8077', 'local preview server used by the screenshot tools in site/tools, not shipped'],
 ];
+if (config.posthogHost) {
+  allowed.push([config.posthogHost, 'PostHog ingestion host from config']);
+  allowed.push([config.posthogHost.replace('.i.posthog.com', '-assets.i.posthog.com'), 'PostHog assets host from config']);
+}
+
 const allowedSeen = new Map();
 check('External http(s) URLs other than the allowed list', (f, s, hits) => {
   for (const m of s.matchAll(/https?:\/\/[^\s"'<>)`\\]+/g)) {

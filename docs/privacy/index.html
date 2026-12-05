@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · Lonumo</title>
-<meta name="description" content="Lonumo keeps everything you log on your iPhone. No account, no analytics, no ads. Purchases are handled by Apple.">
+<meta name="description" content="Lonumo keeps everything you log on your iPhone. No account and no ads. The site and the app use anonymous product analytics. Purchases are handled by Apple.">
 <link rel="canonical" href="https://lonumo.app/privacy/">
 <meta name="theme-color" content="#1E2A2D">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc=' 'sha256-M20g5iw4ZcyaIL1icL0dNkugWn//HB3gGN485Eltz3I=' https://eu-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://eu.i.posthog.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lonumo">
 <meta property="og:title" content="Privacy · Lonumo">
-<meta property="og:description" content="Everything you log stays on your iPhone. No account, no analytics, no ads.">
+<meta property="og:description" content="Everything you log stays on your iPhone. No account and no ads. Anonymous product analytics only.">
 <meta property="og:url" content="https://lonumo.app/privacy/">
 <meta property="og:image" content="https://lonumo.app/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy · Lonumo">
-<meta name="twitter:description" content="Everything you log stays on your iPhone. No account, no analytics, no ads.">
+<meta name="twitter:description" content="Everything you log stays on your iPhone. No account and no ads. Anonymous product analytics only.">
 <meta name="twitter:image" content="https://lonumo.app/og.jpg">
 <meta name="twitter:image:alt" content="Lonumo: One habit at a time. A cairn of three chalk stones on a slate board.">
 <link rel="icon" href="/lonumo-site/favicon.svg" type="image/svg+xml">
@@ -36,6 +36,9 @@
 <script>if('IntersectionObserver' in window){var d=document.documentElement;d.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(window.__chalk===undefined)d.classList.remove('js')},50)})}</script>
 <script src="/lonumo-site/main.js?v=ebe9f6f341" defer></script>
 
+<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_rrsrboGBMUa2j3ngRdeaC4s6ocLDSx6L674kJeBZGtWb",{api_host:"https://eu.i.posthog.com",person_profiles:"identified_only",persistence:"memory",disable_session_recording:true,autocapture:false,capture_pageview:true});
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a||!window.posthog||!posthog.capture)return;var href=a.href;if(!href)return;if(a.getAttribute("data-ph")==="app_store_clicked"||href.indexOf("apps.apple.com")!==-1){posthog.capture("app_store_clicked",{url:href});return}if(/^https?:/i.test(href)&&href.indexOf(location.origin)!==0){posthog.capture("outbound_click",{url:href})}},true);</script>
 </head>
 <body class="page page--privacy">
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -80,7 +83,7 @@
       <a href="/lonumo-site/#included">What is free</a>
       <a href="/lonumo-site/#questions">Questions</a>
     </nav>
-    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
+    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
   </div>
 </header>
 
@@ -89,7 +92,7 @@
   <div class="wrap doc__in">
     <div class="doc__body">
       <h1 class="display display--2">Privacy</h1>
-      <p class="lede doc__lede">Everything you log in Lonumo stays on your iPhone. There is no account, no analytics and no ads, and the app sends nothing to the developer.</p>
+      <p class="lede doc__lede">Everything you log in Lonumo stays on your iPhone. There is no account and no ads.</p>
 
       <section class="doc__part" aria-labelledby="p-stores">
         <h2 id="p-stores">What the app stores</h2>
@@ -103,7 +106,7 @@
 
       <section class="doc__part" aria-labelledby="p-leaves">
         <h2 id="p-leaves">What leaves your iPhone</h2>
-        <p>The app makes no network connections of its own. It has no analytics, no advertising and no third-party code.</p>
+        <p>Your habits and day marks stay on your iPhone. The app talks to Apple for purchases, and it may send anonymous usage events, described below.</p>
         <p>Purchases are made through the App Store. When you open the plans or buy Lonumo Pro, the app talks to Apple about what is available and what you have bought. Apple processes the payment. The developer does not see your card details, your name or your Apple ID.</p>
         <p>Apple gives developers sales reports that do not say who you are. If you have chosen on your iPhone to share analytics with app developers, Apple may also share crash reports and usage figures that do not identify you. These come from Apple under its own privacy policy, not from the app, and you can turn them off in iPhone Settings, under Privacy &amp; Security, Analytics &amp; Improvements.</p>
       </section>
@@ -120,7 +123,7 @@
 
       <section class="doc__part" aria-labelledby="p-children">
         <h2 id="p-children">Children</h2>
-        <p>The app collects no personal information from anyone, children included.</p>
+        <p>The app does not ask for personal information from anyone, children included.</p>
       </section>
 
       <section class="doc__part" aria-labelledby="p-delete">
@@ -128,9 +131,14 @@
         <p>Delete the app and its data is deleted with it. There is no copy anywhere else to ask for. If you want to keep a record first, Lonumo Pro can export everything as a file.</p>
       </section>
 
+      <section class="doc__part" aria-labelledby="p-analytics">
+        <h2 id="p-analytics">Analytics</h2>
+        <p>The site and the app use anonymous, self-contained product analytics (PostHog, on EU servers). They send no names, no emails, no habit text and no advertising identifiers, and they are not used for ads. In the app, you can turn this off in Settings.</p>
+      </section>
+
       <section class="doc__part" aria-labelledby="p-site">
         <h2 id="p-site">This website</h2>
-        <p>This site sets no cookies, runs no analytics and loads nothing from other services. Its fonts and images come from the same server as the page. The site is hosted on GitHub Pages. GitHub may keep request logs of visits, including IP address, browser and time, to operate and secure the service, under GitHub's own privacy policy.</p>
+        <p>The site uses the same anonymous analytics, for page views and outbound clicks. It does not set cookies. Fonts and images come from the same server as the page. The site is hosted on GitHub Pages. GitHub may keep request logs of visits, including IP address, browser and time, to operate and secure the service, under GitHub's own privacy policy.</p>
       </section>
 
       <section class="doc__part" aria-labelledby="p-changes">
@@ -143,8 +151,8 @@
         <p>Lonumo is made by Abhishek Gangadhar, an individual developer. Questions about privacy: <a class="wavy" href="mailto:support@lonumo.app">support@lonumo.app</a></p>
       </section>
 
-      <p class="doc__date">Last updated 5 December 2026. Effective from that date.</p>
-      <p class="doc__download"><a class="wavy" href="https://apps.apple.com/app/id0000000000">Download Lonumo on the App Store</a></p>
+      <p class="doc__date">Last updated 6 December 2026. Effective from that date.</p>
+      <p class="doc__download"><a class="wavy" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked">Download Lonumo on the App Store</a></p>
     </div>
     <div class="doc__art" aria-hidden="true">
       <svg class="art art--ticked" viewBox="0 0 160 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

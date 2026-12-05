@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://lonumo.app/support/">
 <meta name="theme-color" content="#1E2A2D">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tukv65todryK3qjPvUksXfB05T6Zwx4ZOVJBvv0JTGc=' 'sha256-M20g5iw4ZcyaIL1icL0dNkugWn//HB3gGN485Eltz3I=' https://eu-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://eu.i.posthog.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lonumo">
@@ -36,6 +36,9 @@
 <script>if('IntersectionObserver' in window){var d=document.documentElement;d.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(window.__chalk===undefined)d.classList.remove('js')},50)})}</script>
 <script src="/lonumo-site/main.js?v=ebe9f6f341" defer></script>
 
+<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_rrsrboGBMUa2j3ngRdeaC4s6ocLDSx6L674kJeBZGtWb",{api_host:"https://eu.i.posthog.com",person_profiles:"identified_only",persistence:"memory",disable_session_recording:true,autocapture:false,capture_pageview:true});
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a||!window.posthog||!posthog.capture)return;var href=a.href;if(!href)return;if(a.getAttribute("data-ph")==="app_store_clicked"||href.indexOf("apps.apple.com")!==-1){posthog.capture("app_store_clicked",{url:href});return}if(/^https?:/i.test(href)&&href.indexOf(location.origin)!==0){posthog.capture("outbound_click",{url:href})}},true);</script>
 </head>
 <body class="page page--support">
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -80,7 +83,7 @@
       <a href="/lonumo-site/#included">What is free</a>
       <a href="/lonumo-site/#questions">Questions</a>
     </nav>
-    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
+    <a class="plate plate--small" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked" aria-label="Download Lonumo on the App Store"><span>Download</span></a>
   </div>
 </header>
 
@@ -166,7 +169,7 @@
         <h2 id="s-thanks">Acknowledgements</h2>
         <p>Lonumo and this site use two typefaces, both under the SIL Open Font License 1.1: Atkinson Hyperlegible Next, by the Braille Institute of America, and Caveat Brush, by Impallari Type.</p>
       </section>
-      <p class="doc__download"><a class="wavy" href="https://apps.apple.com/app/id0000000000">Download Lonumo on the App Store</a></p>
+      <p class="doc__download"><a class="wavy" href="https://apps.apple.com/app/id0000000000" data-ph="app_store_clicked">Download Lonumo on the App Store</a></p>
     </div>
     <div class="doc__art doc__art--slip" aria-hidden="true">
       <svg class="art art--slip art--slipdoc" viewBox="0 0 116 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

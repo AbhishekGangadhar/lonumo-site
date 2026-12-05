@@ -38,4 +38,4 @@ The domain is not registered yet. When it is:
 
 ## Analytics
 
-`posthogKey` and `posthogHost` in `site/config.json` are empty, so no analytics snippet is shipped. When a PostHog project exists, put the project key and host in those fields, rebuild, and update the privacy page if needed.
+The PostHog project key and EU host live in `site/config.json`. The snippet is privacy-first: memory-only persistence (no cookies), no session recording, no person profiles unless identified, and autocapture off except page views and outbound clicks. App Store buttons send `app_store_clicked`. To turn the snippet off, clear both fields and rebuild.

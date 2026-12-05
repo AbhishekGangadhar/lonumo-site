@@ -2,18 +2,18 @@
 {
   "id": "privacy",
   "path": "/privacy/",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "title": "Privacy · {{appName}}",
-  "description": "{{appName}} keeps everything you log on your iPhone. No account, no analytics, no ads. Purchases are handled by Apple.",
+  "description": "{{appName}} keeps everything you log on your iPhone. No account and no ads. The site and the app use anonymous product analytics. Purchases are handled by Apple.",
   "ogTitle": "Privacy · {{appName}}",
-  "ogDescription": "Everything you log stays on your iPhone. No account, no analytics, no ads."
+  "ogDescription": "Everything you log stays on your iPhone. No account and no ads. Anonymous product analytics only."
 }
 -->
 <article class="doc">
   <div class="wrap doc__in">
     <div class="doc__body">
       <h1 class="display display--2">Privacy</h1>
-      <p class="lede doc__lede">Everything you log in {{appName}} stays on your iPhone. There is no account, no analytics and no ads, and the app sends nothing to the developer.</p>
+      <p class="lede doc__lede">Everything you log in {{appName}} stays on your iPhone. There is no account and no ads.</p>
 
       <section class="doc__part" aria-labelledby="p-stores">
         <h2 id="p-stores">What the app stores</h2>
@@ -27,7 +27,7 @@
 
       <section class="doc__part" aria-labelledby="p-leaves">
         <h2 id="p-leaves">What leaves your iPhone</h2>
-        <p>The app makes no network connections of its own. It has no analytics, no advertising and no third-party code.</p>
+        <p>Your habits and day marks stay on your iPhone. The app talks to Apple for purchases, and it may send anonymous usage events, described below.</p>
         <p>Purchases are made through the App Store. When you open the plans or buy {{appName}} Pro, the app talks to Apple about what is available and what you have bought. Apple processes the payment. The developer does not see your card details, your name or your Apple ID.</p>
         <p>Apple gives developers sales reports that do not say who you are. If you have chosen on your iPhone to share analytics with app developers, Apple may also share crash reports and usage figures that do not identify you. These come from Apple under its own privacy policy, not from the app, and you can turn them off in iPhone Settings, under Privacy &amp; Security, Analytics &amp; Improvements.</p>
       </section>
@@ -44,7 +44,7 @@
 
       <section class="doc__part" aria-labelledby="p-children">
         <h2 id="p-children">Children</h2>
-        <p>The app collects no personal information from anyone, children included.</p>
+        <p>The app does not ask for personal information from anyone, children included.</p>
       </section>
 
       <section class="doc__part" aria-labelledby="p-delete">
@@ -52,9 +52,14 @@
         <p>Delete the app and its data is deleted with it. There is no copy anywhere else to ask for. If you want to keep a record first, {{appName}} Pro can export everything as a file.</p>
       </section>
 
+      <section class="doc__part" aria-labelledby="p-analytics">
+        <h2 id="p-analytics">Analytics</h2>
+        <p>The site and the app use anonymous, self-contained product analytics (PostHog, on EU servers). They send no names, no emails, no habit text and no advertising identifiers, and they are not used for ads. In the app, you can turn this off in Settings.</p>
+      </section>
+
       <section class="doc__part" aria-labelledby="p-site">
         <h2 id="p-site">This website</h2>
-        <p>This site sets no cookies, runs no analytics and loads nothing from other services. Its fonts and images come from the same server as the page. The site is hosted on GitHub Pages. GitHub may keep request logs of visits, including IP address, browser and time, to operate and secure the service, under GitHub's own privacy policy.</p>
+        <p>The site uses the same anonymous analytics, for page views and outbound clicks. It does not set cookies. Fonts and images come from the same server as the page. The site is hosted on GitHub Pages. GitHub may keep request logs of visits, including IP address, browser and time, to operate and secure the service, under GitHub's own privacy policy.</p>
       </section>
 
       <section class="doc__part" aria-labelledby="p-changes">
@@ -68,7 +73,7 @@
       </section>
 
       <p class="doc__date">Last updated {{updated}}. Effective from that date.</p>
-      <p class="doc__download"><a class="wavy" href="{{appStoreUrl}}">Download {{appName}} on the App Store</a></p>
+      <p class="doc__download"><a class="wavy" href="{{appStoreUrl}}" data-ph="app_store_clicked">Download {{appName}} on the App Store</a></p>
     </div>
     <div class="doc__art" aria-hidden="true">
       {{svg:ticked}}

@@ -13,7 +13,7 @@ Everything that can change lives in **`site/config.json`**:
 | `appStoreUrl` | The App Store link behind every Download button (placeholder now) |
 | `domain` | Canonical URLs, Open Graph URLs, robots.txt and sitemap.xml. Planned production domain: `https://lonumo.app` (not bought yet) |
 | `basePath` | Prefix for asset and page paths. Use `/lonumo-site` while the site is on GitHub Pages at `https://abhishekgangadhar.github.io/lonumo-site/`. Set it to `""` when `lonumo.app` is connected, then rebuild. |
-| `posthogKey`, `posthogHost` | PostHog project key and host. Leave both empty to emit no analytics snippet (the default). When both are set, the build injects the snippet and loosens the Content Security Policy for that host. |
+| `posthogKey`, `posthogHost` | PostHog project key and EU host. When both are set, the build injects a privacy-first snippet (memory persistence, no session recording, page views and outbound clicks only). Clear both to emit nothing. |
 | `supportEmail` | The mailto on /support and /privacy (placeholder: support@lonumo.app) |
 | `copyrightHolder` | Footer copyright and the privacy page contact line |
 | `termsUrl` | Apple's standard licence (Terms of use) |
