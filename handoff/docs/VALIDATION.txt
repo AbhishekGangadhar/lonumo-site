@@ -1,0 +1,12 @@
+Validation of dist-site/
+Links, anchors, images, h1, alt, ids, lang, JSON-LD: all OK
+
+Static weights (bytes on disk, uncompressed):
+  /           html   71.9 KB | + css, js, two fonts, favicon 125.8 KB | lazy screenshots (AVIF) 74.4 KB at 1x, 230.4 KB at 2x
+  /privacy/   html   11.8 KB | + css, js, two fonts, favicon 125.8 KB | lazy screenshots (AVIF) 0.0 KB at 1x, 0.0 KB at 2x
+  /support/   html   14.1 KB | + css, js, two fonts, favicon 125.8 KB | lazy screenshots (AVIF) 0.0 KB at 1x, 0.0 KB at 2x
+  /404.html   html    7.1 KB | + css, js, two fonts, favicon 125.8 KB | lazy screenshots (AVIF) 0.0 KB at 1x, 0.0 KB at 2x
+
+Measured in Chrome from http://localhost:8077 (bytes received, no cache, no compression on the test server):
+  1440px at 1x: first view 198.8 KB in 6 requests; whole page after scrolling 301.6 KB in 13 requests; requests to other hosts: 0
+  390px at 3x: first view 198.8 KB in 6 requests; whole page after scrolling 430.4 KB in 13 requests; requests to other hosts: 0

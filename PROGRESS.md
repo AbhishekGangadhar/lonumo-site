@@ -12,3 +12,5 @@
 00:12 opus: hard-rule scan clean (build/HARD-RULE-GREP.txt); links and assets valid, first view about 199 KB (build/VALIDATION.txt); privacy facts, deviations, open questions, README written; habitone-site-static.zip made
 00:12 opus: build done
 00:13 launcher: opus build exited 0
+00:15 pm: opus done, verified; copying handoff to box
+00:16 pm: handoff copied to box /workspace/habit-app/landing/; all done
